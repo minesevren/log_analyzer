@@ -1,0 +1,89 @@
+{
+    "analysis_info": {
+        "generated_at": "2026-06-30 01:06:49",
+        "log_file": "sample.log",
+        "total_logs": 1000
+    },
+    "summary": {
+        "failed_logins": 388,
+        "warnings": 211,
+        "errors": 207,
+        "critical": 87
+    },
+    "top_ips": [
+        {
+            "ip": "192.168.1.20",
+            "count": 168
+        },
+        {
+            "ip": "10.0.0.15",
+            "count": 150
+        },
+        {
+            "ip": "192.168.1.10",
+            "count": 149
+        },
+        {
+            "ip": "10.0.0.5",
+            "count": 140
+        },
+        {
+            "ip": "172.16.0.3",
+            "count": 140
+        },
+        {
+            "ip": "192.168.1.15",
+            "count": 135
+        },
+        {
+            "ip": "172.16.0.5",
+            "count": 118
+        }
+    ],
+    "most_active_user": {
+        "username": "guest",
+        "activity_count": 164
+    },
+    "risk_summary": {
+        "high": 7,
+        "medium": 0,
+        "low": 0
+    },
+    "suspicious_ips": [
+        {
+            "ip": "192.168.1.10",
+            "failed_logins": 55,
+            "risk": "HIGH"
+        },
+        {
+            "ip": "172.16.0.3",
+            "failed_logins": 54,
+            "risk": "HIGH"
+        },
+        {
+            "ip": "192.168.1.15",
+            "failed_logins": 51,
+            "risk": "HIGH"
+        },
+        {
+            "ip": "172.16.0.5",
+            "failed_logins": 46,
+            "risk": "HIGH"
+        },
+        {
+            "ip": "10.0.0.15",
+            "failed_logins": 56,
+            "risk": "HIGH"
+        },
+        {
+            "ip": "192.168.1.20",
+            "failed_logins": 77,
+            "risk": "HIGH"
+        },
+        {
+            "ip": "10.0.0.5",
+            "failed_logins": 49,
+            "risk": "HIGH"
+        }
+    ]
+}
